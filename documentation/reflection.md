@@ -1,9 +1,12 @@
 # Project Background & Reflection
 
-## Theo Woodley 
-## Sunday December 20th 2026
+**Author:** Theo Woodley  
+**Date:** December 20, 2026  
+**Program:** Computer Systems Technology – Fanshawe College
 
-# Background
+---
+
+## 1. Project Background
 
 After finishing my first semester of Computer Systems Technology at Fanshawe College, I wanted to demonstrate the knowledge and practical skills I had developed through a hands-on project during winter break.
 
@@ -13,32 +16,30 @@ Rather than simply completing the assignment, I wanted to use it as an opportuni
 
 This repository contains the Packet Tracer project file, network diagrams, configuration verification, and documentation of the work completed.
 
-# Reflection
+## 2. Project Reflection
 
-What was the most difficult portion of the project?
+### What was the most difficult portion of the project?
 
-The most challenging parts of the project were definitely configuring the router interfaces and ensuring that the two separate networks could communicate successfully. I needed to understand how IP addresses, subnet masks, and default gateways work together in order for end-to-end connectivity to occur.
+The most challenging parts of the project were configuring the router interfaces and ensuring that the two separate networks could communicate successfully. I needed to understand how IP addresses, subnet masks, and default gateways work together to establish end-to-end connectivity.
 
-Why is network documentation important?
+### Why is network documentation important?
 
-Network documentation is important because it provides a clear reference for a network's layout, addressing scheme, devices, and configurations. It makes troubleshooting easier, helps prevent addressing conflicts, and allows other technicians to understand and maintain the network. Good documentation also makes future upgrades and changes easier to plan and implement.
+Network documentation is important because it provides a clear reference for a network's layout, addressing scheme, devices, and configurations. It makes troubleshooting easier, helps prevent addressing conflicts, and allows other technicians to understand and maintain the network.
 
-# Skills Developed
+Good documentation also makes future upgrades and changes easier to plan and implement.
 
-IPv4 addressing and subnetting
+## 3. Skills Developed
 
-Cisco IOS command-line configuration
+Through this project, I practised and developed the following skills:
 
-Router and switch configuration
+- IPv4 addressing and subnetting
+- Cisco IOS command-line configuration
+- Router and switch configuration
+- SSH remote device management
+- Network connectivity testing
+- Technical documentation
+- Troubleshooting and verification
 
-SSH remote device management
+## 4. Future Improvements
 
-Network connectivity testing
-
-Technical documentation
-
-Troubleshooting and verification
-
-# Future Improvements
-
-I would like to continue developing this project by increasing the amount of devices in the network, introducing VLSM, exploring more advanced routing concepts, and improving network security as I gain more experience.
+I would like to continue developing this project by increasing the number of devices in the network, introducing Variable Length Subnet Masking (VLSM), exploring more advanced routing concepts, and improving network security as I gain more experience.
