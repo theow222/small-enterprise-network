@@ -10,7 +10,10 @@ A small enterprise network designed and configured using Cisco Packet Tracer. Th
 
 ## Network Design
 ![Small Enterprise Network Logical Topology](screenshots/logical-topology.png)
-The network is divided into two separate IPv4 subnets using /26 subnetting.
+The network is divided into two separate IPv4 subnets using /26 subnetting. This allows
+each network to support additional devices as it grows. The Cisco ISR 4321 router connects
+the two separate subnets through its GigabitEthernet interfaces. Because both networks are 
+directly connected to the router, communication between them does not require static routes.
 
 | Device | Interface | IP Address |
 |---|---|---|
