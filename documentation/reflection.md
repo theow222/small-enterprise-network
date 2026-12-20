@@ -12,17 +12,13 @@ This repository contains the Packet Tracer project file, network diagrams, confi
 
 # Project Reflection
 
-1. What was the most difficult portion of the project?
+What was the most difficult portion of the project?
 
-One of the more challenging parts was configuring the router interfaces and ensuring that two separate networks could communicate successfully. I needed to understand how IP addresses, subnet masks, and default gateways work together.
+The most challenging parts of the project were definitely configuring the router interfaces and ensuring that the two separate networks could communicate successfully. I needed to understand how IP addresses, subnet masks, and default gateways work together in order for end-to-end connectivity to occur.
 
-Troubleshooting connectivity and verifying configurations using Cisco IOS commands helped me better understand how different network devices communicate.
+Why is network documentation important?
 
-2. Why is network documentation important?
-
-Network documentation is important because it provides a clear reference for a network's layout, addressing scheme, devices, and configurations.
-
-It makes troubleshooting easier, helps prevent addressing conflicts, and allows other technicians to understand and maintain the network. Good documentation also makes future upgrades and changes easier to plan and implement.
+Network documentation is important because it provides a clear reference for a network's layout, addressing scheme, devices, and configurations. It makes troubleshooting easier, helps prevent addressing conflicts, and allows other technicians to understand and maintain the network. Good documentation also makes future upgrades and changes easier to plan and implement.
 
 # Skills Developed
 
