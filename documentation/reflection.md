@@ -1,4 +1,4 @@
-## Project Background & Reflection
+# Project Background & Reflection
 
 # Project Background
 
