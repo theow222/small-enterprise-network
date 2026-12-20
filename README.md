@@ -52,6 +52,15 @@ Successfully tested connectivity between devices on both networks using ping.
 
 ## Project File
 The Cisco Packet Tracer project file is included in this repository.
+[View Project File](packet-tracer/small-enterprise-network.pkt)
+
+## Documentation
+
+Detailed configuration notes covering the router, switches, IPv4 addressing, SSH security, and network verification as well as my own personal reflection on the project.
+
+[View Technical Configuration](documentation/technical-configuration.md)
+
+[View Project Reflection](documentation/reflection.md)
 
 ## Project Screenshots
 
