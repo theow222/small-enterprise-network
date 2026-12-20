@@ -72,11 +72,11 @@ The Cisco Packet Tracer project file is included in this repository.
 
 **Router Interface Status**
 
-![Router Interfaces](screenshots/router-interfaces.png)
+![Router Interfaces](screenshots/show-interfaces.png)
 
-**Routing Table**
+**Routing Table, SSH, Interface Brief**
 
-![Routing Table](screenshots/routing-table.png)
+![Routing Table](screenshots/show-ip-rout-ssh-int-brief.png)
 
 **Connectivity Test**
 
