@@ -55,9 +55,6 @@ The Cisco Packet Tracer project file is included in this repository.
 
 ## Project Screenshots
 
-### Logical Network Topology
-![Logical Network Topology](screenshots/logical-topology.png)
-
 ### Physical Network Layout
 
 **Wiring Closet**
@@ -76,7 +73,7 @@ The Cisco Packet Tracer project file is included in this repository.
 
 **Routing Table, SSH, Interface Brief**
 
-![Routing Table](screenshots/show-ip-rout-ssh-int-brief.png)
+![Routing Table](screenshots/show-ip-route-ssh-int-brief.png)
 
 **Connectivity Test**
 
