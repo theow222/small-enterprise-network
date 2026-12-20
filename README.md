@@ -9,6 +9,7 @@ A small enterprise network designed and configured using Cisco Packet Tracer. Th
 - 2 × PCs
 
 ## Network Design
+![Small Enterprise Network Logical Topology](logical-topology.png)
 The network is divided into two separate IPv4 subnets using /26 subnetting.
 
 | Device | Interface | IP Address |
