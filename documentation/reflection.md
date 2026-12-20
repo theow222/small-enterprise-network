@@ -1,6 +1,9 @@
 # Project Background & Reflection
 
-# Project Background
+## Theo Woodley 
+## Sunday December 20th 2026
+
+# Background
 
 After finishing my first semester of Computer Systems Technology at Fanshawe College, I wanted to demonstrate the knowledge and practical skills I had developed through a hands-on project during winter break.
 
@@ -10,7 +13,7 @@ Rather than simply completing the assignment, I wanted to use it as an opportuni
 
 This repository contains the Packet Tracer project file, network diagrams, configuration verification, and documentation of the work completed.
 
-# Project Reflection
+# Reflection
 
 What was the most difficult portion of the project?
 
@@ -38,4 +41,4 @@ Troubleshooting and verification
 
 # Future Improvements
 
-I would like to continue developing this project by expanding the network, introducing VLSM, exploring more advanced routing concepts, and improving network security as I gain more experience.
+I would like to continue developing this project by increasing the amount of devices in the network, introducing VLSM, exploring more advanced routing concepts, and improving network security as I gain more experience.
