@@ -52,3 +52,32 @@ Successfully tested connectivity between devices on both networks using ping.
 
 ## Project File
 The Cisco Packet Tracer project file is included in this repository.
+
+## Project Screenshots
+
+### Logical Network Topology
+![Logical Network Topology](screenshots/logical-topology.png)
+
+### Physical Network Layout
+
+**Wiring Closet**
+
+![Wiring Closet](screenshots/wiring-closet.png)
+
+**Corporate Office**
+
+![Corporate Office](screenshots/corporate-office.png)
+
+### Network Verification
+
+**Router Interface Status**
+
+![Router Interfaces](screenshots/router-interfaces.png)
+
+**Routing Table**
+
+![Routing Table](screenshots/routing-table.png)
+
+**Connectivity Test**
+
+![Connectivity Test](screenshots/connectivity-test.png)
